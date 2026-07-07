@@ -7,7 +7,7 @@ import org.springframework.stereotype.Repository;
 
 import character_api.entity.Character;
 
-@Repository
+
 public interface CharacterRepository extends JpaRepository<Character, Long> {
 
     List<Character> findByUniverse(String universe);

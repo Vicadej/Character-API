@@ -1,0 +1,265 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+  background-color: navy;
+  color: white;
+  line-height: 1.5;
+}
+
+.site-header {
+  text-align: center;
+  padding: 2.5rem 1rem 1.5rem;
+  background: linear-gradient(135deg, navy, teal);
+}
+
+.site-header h1 {
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+}
+
+.tagline {
+  margin-top: 0.5rem;
+  color: silver;
+  font-size: 1rem;
+}
+
+.search-section {
+  display: flex;
+  justify-content: center;
+  padding: 1.5rem 1rem;
+  background-color: navy;
+}
+
+.search-form {
+  display: flex;
+  width: 100%;
+  max-width: 500px;
+  gap: 0.5rem;
+}
+
+.search-input {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.search-button {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  background-color: red;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.search-button:hover {
+  background-color: maroon;
+}
+
+.character-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.character-card {
+  background-color: navy;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+}
+
+.character-card:hover {
+  transform: translateY(-4px);
+}
+
+.character-image {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  background-color: teal;
+}
+
+.character-name {
+  padding: 0.9rem 1rem 0.4rem;
+  font-size: 1.3rem;
+  color: red;
+}
+
+.character-details {
+  list-style: none;
+  padding: 0 1rem 1.2rem;
+}
+
+.character-details li {
+  margin-top: 0.3rem;
+  font-size: 0.9rem;
+  color: silver;
+}
+
+.site-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  color: silver;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.site-nav a:hover {
+  color: red;
+}
+
+.details-main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+}
+
+.details-image {
+  width: 320px;
+  max-width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 10px;
+  background-color: teal;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.details-info {
+  flex: 1;
+  min-width: 280px;
+}
+
+.details-name {
+  font-size: 2rem;
+  color: red;
+}
+
+.details-universe {
+  color: silver;
+  margin-bottom: 1.2rem;
+}
+
+.details-section {
+  margin-bottom: 1.2rem;
+}
+
+.details-section h3 {
+  color: white;
+  margin-bottom: 0.4rem;
+  font-size: 1.1rem;
+}
+
+.details-section p,
+.details-section li {
+  color: silver;
+  font-size: 0.95rem;
+}
+
+.details-section ul {
+  padding-left: 1.2rem;
+}
+
+.about-main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+}
+
+.about-image {
+  width: 320px;
+  max-width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+  background-color: teal;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.about-info {
+  flex: 1;
+  min-width: 280px;
+}
+
+.form-main {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+}
+
+.character-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.character-form label {
+  font-size: 0.9rem;
+  color: silver;
+  margin-top: 0.6rem;
+}
+
+.character-form input,
+.character-form textarea {
+  padding: 0.6rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.character-form button {
+  margin-top: 1.2rem;
+  align-self: flex-start;
+}
+
+.details-actions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+.delete-form {
+  display: inline;
+}
+
+.delete-button {
+  background-color: maroon;
+}
+
+.delete-button:hover {
+  background-color: darkred;
+}

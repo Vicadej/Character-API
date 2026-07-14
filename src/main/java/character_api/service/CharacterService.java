@@ -37,6 +37,9 @@ public class CharacterService {
         existing.setDescription(updatedCharacter.getDescription());
         existing.setUniverse(updatedCharacter.getUniverse());
         existing.setSpecies(updatedCharacter.getSpecies());
+        existing.setRole(updatedCharacter.getRole());
+        existing.setImageUrl(updatedCharacter.getImageUrl());
+        existing.setPowerLevel(updatedCharacter.getPowerLevel());
         return characterRepository.save(existing);
     }
 

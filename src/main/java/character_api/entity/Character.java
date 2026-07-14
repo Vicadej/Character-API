@@ -32,4 +32,10 @@ public class Character {
     private String universe;
 
     private String species;
+
+    private String role;
+
+    private String imageUrl;
+
+    private Integer powerLevel;
 }

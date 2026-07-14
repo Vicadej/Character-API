@@ -1,4 +1,6 @@
-<#include "common/header.ftl">
+<#assign pageTitle = "About - Character Gallery">
+<#assign headerTitle = "About This Site">
+<#include "common/header.ftlh">
 
   <main class="about-main">
     <img src="/images/about.jpeg" alt="About the Character Gallery" class="about-image">
@@ -30,4 +32,4 @@
     </div>
   </main>
 
-<#include "common/footer.ftl">
+<#include "common/footer.ftlh">

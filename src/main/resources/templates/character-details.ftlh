@@ -1,4 +1,4 @@
-<#include "common/header.ftl">
+<#include "common/header.ftlh">
 
   <main class="details-main">
     <img src="${character.imageUrl!""}" alt="${character.name}" class="details-image">
@@ -19,7 +19,7 @@
 
       <section class="details-section">
         <h3>Power Level</h3>
-        <p>${character.powerLevel!""}</p>
+        <p><#if character.powerLevel??>${character.powerLevel?c}</#if></p>
       </section>
 
       <section class="details-section">
@@ -28,12 +28,10 @@
       </section>
 
       <div class="details-actions">
-        <a href="/edit/${character.characterId?c}" class="search-button">Edit</a>
-        <form method="post" action="/characters/${character.characterId?c}/delete" class="delete-form">
-          <button type="submit" class="search-button delete-button">Delete</button>
-        </form>
+        <a href="/updateForm/${character.characterId?c}" class="search-button">Edit</a>
+        <a href="/characters/${character.characterId?c}/delete" class="search-button delete-button">Delete</a>
       </div>
     </div>
   </main>
 
-<#include "common/footer.ftl">
+<#include "common/footer.ftlh">
